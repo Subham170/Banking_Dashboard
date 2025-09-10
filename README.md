@@ -6,14 +6,13 @@ This project focuses on building an interactive **Banking Dashboard** using Powe
 
 ## 📌 Project Workflow
 
-Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI Dashboard
+Data ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI Dashboard
 
 ---
 
 ## 📊 Dataset Information
 
 - **Number of columns**: 24
-- **Stored in**: MySQL
 
 ---
 
@@ -69,15 +68,13 @@ Data ➡️ MySQL ➡️ Data Cleaning & Preparation ➡️ EDA ➡️ Power BI 
 
 ## 🚀 Tools & Technologies
 
-- **Database**: MySQL
 - **Visualization**: Power BI
-- **Languages**: SQL, DAX (in Power BI)
+- **Languages**: Python, SQL, DAX (in Power BI)
 
 ---
 
 ## 🧠 Learnings
 
-- Data wrangling using SQL
 - Power BI conditional columns
 - Deriving insights through EDA
 - Building multi-page dashboards for presentation
